@@ -2,7 +2,7 @@
 """
 Created on Tue Oct 14 12:47:51 2025
 
-@author: bless
+@author: Chidera
 """
 
 #TwoSum (given a target number to loop through a list and give an output of the two numbers that add up to the target)
